@@ -1,0 +1,37 @@
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: #f7f7f7;
+        }
+        
+        table .coeur {
+            border-collapse: collapse;
+            margin: 20px auto;
+            table-layout: fixed;
+            line-height: 0;
+        }
+        
+        table .coeur td {
+            width: 100px;
+            height: 100px;
+            padding: 0;
+        }
+        
+        .oui {
+            background: #e74c3c;
+            border-radius: 4px;
+        }
+        
+        .off {
+            background: black;
+        }
+        
+        @media (max-width:420px) {
+            table .coeur td {
+                width: 14px;
+                height: 14px;
+            }
+        }
